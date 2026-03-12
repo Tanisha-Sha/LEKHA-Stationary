@@ -12,9 +12,11 @@ function Categories(){
        return(
         <section>
             <h2>Categories</h2>
+            <div className="categories-grid">
             {categories.map((category)=>(
-                <CategoryCard name={category}/>
+                <CategoryCard key={category} name={category}/>
             ))}
+            </div>
         </section>
     );
 }

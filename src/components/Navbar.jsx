@@ -1,14 +1,17 @@
 function Navbar() {
   return (
-    <nav>
-        <h2>Lekha</h2>
-        <ul>
+    <nav className="navbar">
+        <h2 className="logo">Lekha</h2>
+        <ul className="nav-links">
             <li>Home</li>
             <li>Shop</li>
             <li>Categories</li>
             <li>Cart</li>
         </ul>
-      Navbar
+        <div className="nav-auth">
+          <span>Login</span><span>Signup</span>
+        </div>
+     
     </nav>
   );
 }
