@@ -11,13 +11,22 @@ import "./App.css";
 function App() {
 
   const [cart,setCart]=useState([]);
+  const [wishlist,setWishlist]=useState([]);
   return (
     <BrowserRouter>
       <Navbar cart={cart} />
       <Routes>
-        <Route path="/" element={<Home/>}/>
-        <Route path="/shop" element={<Shop setCart={setCart} cart={cart}/>}/>
-        <Route path="/wishlist" element={<Wishlist/>}/>
+        <Route path="/" element={<Home wishlist={wishlist} setWishlist={setWishlist}/>}/>
+        <Route path="/shop" element={<Shop 
+        setCart={setCart} 
+        cart={cart}
+        wishlist={wishlist}
+        setWishlist={setWishlist}/>}/>
+        <Route path="/wishlist" element={<Wishlist 
+        wishlist={wishlist} 
+        setWishlist={setWishlist} 
+        cart={cart}
+        setCart={setCart}/>}/>
         <Route path="/cart" element={<Cart cart={cart} setCart={setCart}/>}/>
       </Routes>
       <Footer/>

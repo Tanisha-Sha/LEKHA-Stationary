@@ -1,7 +1,8 @@
-function CategoryCard(props){
+function CategoryCard({name,image}){
     return(
         <div className="category-card">
-            <h3>{props.name}</h3>
+            <img src={image} alt={name}/>
+            <h3>{name}</h3>
         </div>
     );
 }
