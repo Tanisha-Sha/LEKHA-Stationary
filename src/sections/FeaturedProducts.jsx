@@ -3,7 +3,7 @@ import ProductCard from "../components/ProductCard";
 import { Link } from "react-router-dom";
 
 
-function FeaturedProducts({wishlist,setWishlist}){
+function FeaturedProducts({cart,setCart,wishlist,setWishlist}){
     return(
         <section className="featured-products">
             <h2>Featured Products</h2>
@@ -15,6 +15,8 @@ function FeaturedProducts({wishlist,setWishlist}){
                  price={product.price}
                  image={product.image}
                  product={product}
+                 cart={cart}
+                 setCart={setCart}
                  wishlist={wishlist}
                  setWishlist={setWishlist}
                  />)

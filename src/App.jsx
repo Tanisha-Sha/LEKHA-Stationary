@@ -16,7 +16,7 @@ function App() {
     <BrowserRouter>
       <Navbar cart={cart} />
       <Routes>
-        <Route path="/" element={<Home wishlist={wishlist} setWishlist={setWishlist}/>}/>
+        <Route path="/" element={<Home wishlist={wishlist} setWishlist={setWishlist} cart={cart} setCart={setCart}/>}/>
         <Route path="/shop" element={<Shop 
         setCart={setCart} 
         cart={cart}

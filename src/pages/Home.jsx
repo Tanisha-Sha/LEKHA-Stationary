@@ -3,13 +3,15 @@ import Categories from "../sections/Categories";
 import FeaturedProducts from "../sections/FeaturedProducts";
 import WhyLekha from "../sections/WhyLekha";
 
-function Home({wishlist,setWishlist}){
+function Home({wishlist,setWishlist,cart,setCart}){
     return(
         <div>
             <Hero/>
             <Categories/>
             <FeaturedProducts  wishlist={wishlist}
-            setWishlist={setWishlist}/>
+            setWishlist={setWishlist}
+            cart={cart}
+            setCart={setCart}/>
             <WhyLekha/>
             
         </div>
