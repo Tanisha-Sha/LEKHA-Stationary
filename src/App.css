@@ -103,7 +103,7 @@
         /*product card*/
         
         .product-card {
-            border: 1px solid #ddd;
+            border: 1px solid #F7F3EF;
             text-align: center;
             border-radius: 10px;
             position: relative;
@@ -112,6 +112,7 @@
             gap: 12px;
             display: flex;
             flex-direction: column;
+            background-color: #e6dfd8;
         }
         
         .product-card img {
